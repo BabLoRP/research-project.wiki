@@ -1,5 +1,3 @@
-# Group Agreement
-
 ## Ambitions
 
 High, ... but realistic, this is a 7.5 ECTS point course, and we will attribute the work amount that fits it.
