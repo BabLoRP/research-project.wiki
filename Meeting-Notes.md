@@ -75,3 +75,71 @@ Then develop a tool that a) creates a collective visualisation of analysis resul
 - What security areas do they cover
 - how do they show their findings (vs how should they visualize it)
 - static analysis
+
+
+## 08. September
+
+### Pick Supervisor & Project
+
+- We are going with the ArchLens project & Mircea as supervisor
+- The project that we are imagining is:
+  - a small performance refactoring
+  - other small usability enhancing features for the VS code plugin
+
+- Emails to other considered supervisors have been sent
+- A meeting on thursday have been setup with Mircea
+- Mircea is now confirmed Supervisor on LearnIT
+
+### Repo
+
+- An Organisation has been created on Github: [`BabLoRP`](https://github.com/orgs/BabLoRP/)
+- `ArchLens` and `ArchLens-VsCode-Extension` are forked as repos under the `BabLoRP` org
+- `ArchLens` and `ArchLens-VsCode-Extension` are running locally on both group members primary school computers
+- The `research-project` repo has been moved to the `BabLoRP` org & the project copied
+- A `Literature` view has been added to the project to add academic literature issues, for transparent work on who is reading what - ensure no double work
+
+### Timeline
+
+- An unofficial proposed timeline has been scetshed but since RQ are undefined, this is too early to note down (both members have taken an image of the whiteboard)
+
+## Meeting with Mircea
+
+### How will we work together
+
+- meeting weekly or bi-weekly
+  - how long (30 min ?)
+- feedback
+  - @ meeting
+  - we present
+    - new work (+results?)
+    - challenges
+    - road blocks
+  - he provide
+    - critique
+    - suggestions
+    - pointers
+    - direction
+  - we will throughout the weeks provide report sections that we would like feedback on
+
+### Formalities
+
+- expectations of report (e.g. no. pages)
+- use of AI
+
+### Discussion on Directions & RQ's
+
+we have been thinking:
+
+- usability tests
+- testing architectural drift
+- (performance, design and bug fixes of archlens before experiments)
+- Emperical user experiments
+  - Lab test (we setup 1 or more repos with specified architecture) [20 - 30 expected participants] to be statistically significant
+  - Survey - should we send it out on stackoverflow and python forums?
+- Analysis of results
+
+### Other Questions
+
+- Who is the target user & what is the target project?
+  - (Python projects are often small and without a specified architecture)
+- How much & what should be changed for ArchLens
