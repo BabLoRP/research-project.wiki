@@ -102,9 +102,11 @@ Then develop a tool that a) creates a collective visualisation of analysis resul
 
 - An unofficial proposed timeline has been scetshed but since RQ are undefined, this is too early to note down (both members have taken an image of the whiteboard)
 
-## Meeting with Mircea
+## 11. September - Meeting with Mircea
 
-### How will we work together
+### Agenda
+
+#### How will we work together
 
 - meeting weekly or bi-weekly
   - how long (30 min ?)
@@ -121,12 +123,12 @@ Then develop a tool that a) creates a collective visualisation of analysis resul
     - direction
   - we will throughout the weeks provide report sections that we would like feedback on
 
-### Formalities
+#### Formalities
 
 - expectations of report (e.g. no. pages)
 - use of AI
 
-### Discussion on Directions & RQ's
+#### Discussion on Directions & RQ's
 
 we have been thinking:
 
@@ -138,8 +140,44 @@ we have been thinking:
   - Survey - should we send it out on stackoverflow and python forums?
 - Analysis of results
 
-### Other Questions
+#### Other Questions
 
 - Who is the target user & what is the target project?
   - (Python projects are often small and without a specified architecture)
 - How much & what should be changed for ArchLens
+
+### Meeting notes
+
+#### Formalities
+- Monday afternoon - weekly, 15-15.45
+- If nothing new, no meeting
+- We will bring what we have worked on, get feedback
+- Report: Early feedback, but not too detailed reading
+    - Start early, mid semester
+- Honest feedback, many iterations for some parts (like the actual code)
+- Make it clear for Mircea, then most people will get it
+- No template, unless we need to send it to someone/somewhere
+    - Would take longer to make fit for conference, we can decide if something appears
+- Need to be concise
+- Not Word (lol)
+    - Overleaf
+- AI: Don’t use for intellectual work, use for language stuff
+    - But we are responsible for everything!
+    - Code review, as if it was written by human
+
+#### The project
+- Performance - probably in core, not extension
+- Look at original thesis
+- Initial refactoring
+- How is the graph represented, how to update not remake
+- Leave code cleaner than we found it
+- If coding takes long time, that is whole project
+- If more time, then usability testing
+- Performance + usability improvement might be enough for RP
+- Plan for AB testing or qualitative studies to actually do in thesis
+- Qualitative could be enough, definitive improvements might not happen
+- RQ:
+    - Performance, given current version
+    - Usability issues, given current version
+- Testing with performance fixed version, applying feedback to improve usability/usefullness
+- Testing on a teams own project, AB testing as backup
