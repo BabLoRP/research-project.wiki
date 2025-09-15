@@ -18,6 +18,8 @@
   - Currently uses Astroid (Python file tree reader)
   - Requires `__init__.py` files
   - Reads only files with `.py`
+  - `core` folder is used by both views, utils and `cli_interface`
+  - C# has `SyntaxWalker` which could be a good alternative to Astroid
 - Additionally, add research for why C#, to make more academic + argue our choice
 
 #### Meeting with Mircea
