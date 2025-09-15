@@ -34,6 +34,21 @@
 - Project statement: What is the motivation, what is the problem, what is the plan (1 page max, ready for next monday)
 - Next meeting remote
 
+#### Title Options
+- A Case Study of Extending A *Static Analysis Tool for High-Level Dependency View Generation* From Single To Multiple Languages
+- A Case Study of Extending A *Static Analysis Tool for High-Level Dependency View Generation* From Single To Multi-Language Support
+- Extending A *Static Analysis Tool for High-Level Dependency View Generation* From Python To Multi-Language Support: A Case Study
+
+_Potential abbreviations_
+- HLDV Tool
+- HiLDeViG
+
+#### Research Question
+- How might we ... 
+- Challenges and opportunities
+- How can we extract the language-independent parts from a project like ArchLens such that we can extend it to other languages?
+- How can we extend a *Static Analysis Tool for High-Level Dependency Views* with support for a second languages?
+
 
 ## 11. September - Meeting with Mircea
 
