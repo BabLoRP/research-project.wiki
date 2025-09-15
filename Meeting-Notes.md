@@ -11,6 +11,21 @@
 - Explore possibility of extending to other languages
   - Potentially waiting with testing until thesis
 
+#### Language extension
+
+- Probably C#
+- Should be doable, but requires some refactoring
+  - Currently uses Astroid (Python file tree reader)
+  - Requires `__init__.py` files
+  - Reads only files with `.py`
+- Additionally, add research for why C#, to make more academic + argue our choice
+
+#### Meeting with Mircea
+
+- Language extension (+ maybe performance, usability improvements)
+- Wait with empirical testing until thesis
+  - Empirical testing for Python projects difficult, too specific
+
 
 ## 11. September - Meeting with Mircea
 
