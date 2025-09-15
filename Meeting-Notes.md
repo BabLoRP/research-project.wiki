@@ -22,11 +22,17 @@
   - C# has `SyntaxWalker` which could be a good alternative to Astroid
 - Additionally, add research for why C#, to make more academic + argue our choice
 
-#### Meeting with Mircea
+### Meeting with Mircea
 
 - Language extension (+ maybe performance, usability improvements)
+  - How to extend? New ArchLens-C#, or same visualization but different cores
 - Wait with empirical testing until thesis
   - Empirical testing for Python projects difficult, too specific
+- System design
+- A case study of extending a single-language static analysis tool for high-level dependency view generation to a multi-lingual tool (ish, Mircea has several formulations)
+- Research question: How can we extend...
+- Project statement: What is the motivation, what is the problem, what is the plan (1 page max, ready for next monday)
+- Next meeting remote
 
 
 ## 11. September - Meeting with Mircea
