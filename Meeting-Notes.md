@@ -1,5 +1,13 @@
 ## 22. september
 
+### Agenda
+
+- Problem statement, RQ's, timeline (see Wiki)
+- Init work on C# parsing
+- Init work on creating/updating architecture of system
+
+### "Meeting" with Mircea
+
 - Problem statement draft
 - Directions on RQ's
 - Previous student reports
