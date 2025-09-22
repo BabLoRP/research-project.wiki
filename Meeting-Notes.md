@@ -1,4 +1,9 @@
-# Meeting Notes
+## 22. september
+
+- Problem statement draft
+- Directions on RQ's
+- Previous student reports
+- Timeline
 
 ## 15. september
 
