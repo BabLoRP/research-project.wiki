@@ -15,9 +15,7 @@ However, similar to other dependency visualisation tools, ArchLens currently onl
 <!-- Proposal -->
 Therefore, we propose to extend ArchLens by adding analysis support for extracting and visualising module dependencies in C# projects.
 
-<!-- If adding: mapping to general -->
-(If we want to add a mapping to general solutions)
-While our case focuses on C#/.NET, the approach is designed to be language-agnostic and adapter-based. By documenting clear extension points, test fixtures, and an evaluation protocol, we enable other teams to add new languages and to reproduce results across repositories and environments.
+While our case focuses on extending the current ArchLens system to also support C#, the approach is designed to be language-agnostic and adapter-based. By clearly documenting the extension process, we enable other teams to add new languages and to reproduce results across repositories and environments.
 
 
 ## V1
