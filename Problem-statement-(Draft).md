@@ -37,3 +37,11 @@ We propose, to extend archlens to show module dependencies for c# projects
 
 - we will measure
 - map it to a general thing
+
+## Whiteboard notes
+
+![IMG_1422](https://github.com/user-attachments/assets/d5ecf0c8-8230-42c7-961f-114a9f5e9b57)
+
+![IMG_1423](https://github.com/user-attachments/assets/aef39349-951d-49f4-9167-da5a8c070023)
+
+![IMG_1424](https://github.com/user-attachments/assets/224d75c5-2ccf-450e-a947-dcb31be58a41)
