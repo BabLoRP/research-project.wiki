@@ -1,3 +1,26 @@
+## 29. september
+
+### Agenda
+
+- Confirm data flow
+- Decide on architecture
+  - Layered architecture with strategy pattern for different inputs (Python and C#) and outputs (PUML, JSON, PNG)
+- Continue on C# parsing
+- Decide on how to merge Python and C#
+  - We propose to rewrite all the Python code to C#, since there is a lot of coupling, and it would require close to the same amount of work to refactor the existing code
+  - Also makes it easier to implement our proposed architecture
+  - Plus, avoiding having both Python and C# code in one project
+  - ...and we prefer to write in C#
+
+### Meeting with Mircea
+- Proposed architecture
+  - CLI vs HTTPS
+- C# decision
+  - Keep Python (maybe for now), make C# version in parallel, considering extensibility
+- Next time: Agree on naming
+- Focus on creating JSON for VSCode extension, maybe git later
+
+
 ## 22. september
 
 ### Agenda
