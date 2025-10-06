@@ -8,6 +8,8 @@
 - Move existing C# code around using new skeleton
 - Agree on data structure for dependency graph
 - Begin implementing stuff
+  - C# parsing with Regex
+- Setup test project
 
 ### Meeting with Mircea
 
