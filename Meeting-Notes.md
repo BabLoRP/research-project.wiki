@@ -1,3 +1,18 @@
+## 6. october
+
+### Agenda
+
+- Since last meeting:
+  - Graph to JSON converter: Basic solution exists, not tested
+  - Skeleton with decided architecture. C# in separate folder to completely separate C# and Python (for now at least)
+- Move existing C# code around using new skeleton
+- Agree on data structure for dependency graph
+- Begin implementing stuff
+
+### Meeting with Mircea
+
+- Naming of modules etc.
+
 ## 29. september
 
 ### Agenda
