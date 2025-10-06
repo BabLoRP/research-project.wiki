@@ -14,6 +14,10 @@
 ### Meeting with Mircea
 
 - Naming of modules etc.
+  - "Baseline", maybe "LastVersion" or something
+- Caching: Two caches, one for last local graph, and for Git master branch(?)
+  - Comparing to specific commit?
+  - Caching last render
 
 ## 29. september
 
