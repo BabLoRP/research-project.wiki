@@ -1,3 +1,15 @@
+## 20. october
+
+### Agenda
+
+- Since last meeting
+  - Nothing :)
+- Caching, detecting changed files
+- Rendering with PlantUML
+  - MVP done
+- No meeting with Mircea, sending status e-mail instead
+
+
 ## 6. october
 
 ### Agenda
