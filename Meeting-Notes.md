@@ -1,3 +1,37 @@
+## 27. october
+
+### Agenda
+
+- Since last meeting
+  - Baseline -> snapshot
+  - Implement both snapshot managers: Local and Git
+  - Update DependencyGraph
+    - Optimize adding of nodes to existing graph
+    - Add serialization of graph
+  - Rendering
+    - Fix Json render bugs
+    - Testing
+- Continue work on change detector and snapshot managers
+- Connect with VSCode extension, see if JSON works
+  - Extension doesn't seem to work at all??
+
+### Meeting with Mircea
+
+- Extension: Does not work for us at all
+  - Does it work for Mircea/original developers?
+  - Move focus away from it, or spend lots of energy debugging (might not have time)
+  - Write to original developers (Sebastian and Casper), see if they can figure it out
+    - Until then, focus on other things
+- Show CLI flow, missing aggregations and multi-view
+- Caching is almost there
+- Make sure to finish nicely, not start too many extra features
+- Start writing report/agree on structure on report
+- Next two-three weeks focus on code, then report
+- Don't focus on maintainability in report
+
+- Wine recommendation: Stilio Primitivo di Manduria Mottura (Kvickly)
+
+
 ## 20. october
 
 ### Agenda
