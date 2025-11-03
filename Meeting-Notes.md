@@ -1,3 +1,23 @@
+## 3. november
+
+### Agenda
+
+- Since last meeting
+  - Nothing :)
+- Finish open issues
+  - Serializing and cache
+  - Aggregating dependencies
+
+### Meeting with Mircea
+
+- Nothing much to say, focus on bug fixing and more coding
+- VS code extension works now, which is nice
+  - Debug: 'python setup.py develop'
+  - .venv is a bit awkward for C# developers, but for now it is okay
+- Goal: Not quantity, but quality and understanding
+- We will need more time to code, but don't forget the report
+
+
 ## 27. october
 
 ### Agenda
