@@ -1,3 +1,21 @@
+## 10. november
+
+### Agenda
+
+- Since last meeting
+  - Many small fixes
+- Aggregating in PlantUML and JSON
+  - JSON still a WIP
+- Bug fixing: DateTime, Normalising paths etc.
+
+### Meeting with Mircea
+
+- Feature freeze
+- Start report next week, but no actual code freeze
+- Next week: Longer meeting discussing report structure
+- Remember: Report should support future thesis work
+
+
 ## 3. november
 
 ### Agenda
