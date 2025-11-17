@@ -1,3 +1,32 @@
+## 17. november
+
+### Agenda
+
+- Since last meeting
+  - Tests and bugfixing
+  - Aggregated view
+- Connecting with VSCode: Using DLL
+- More tests
+- Report focus considerations
+
+### Meeting with Mircea
+- Report focus:
+  - Developing on a dead system: Too specific
+  - Dont worry about theoretical focus, just write what we have been doing
+  - Any generel lessons learned on extending to c-sharp from python?
+  - Focus on design/architecture, since that has been our focus during project
+  - Do the design, document it, be done
+  - Maintainability, extensibility. Choose one focus. Extensibility is easier to argue for/answer. Maintainability is a bonus, not main idea
+    - Arguing extensibility in design
+- Report structure/format:
+  - IEEE? Maybe, if we want. No preference
+  - V-shape, introduction, problem, solution, discussion
+  - Related work: Yes, but they probably dont focus on design. Try to find few existing tools with architecture/design
+  - Background: Yes, on Archlens. 2 pages, minimal. Expecting software engineering knowledge of reader
+- Different types of dependencies? Could be interesting to discuss
+- History of a project with Archlens (for thesis, not now)
+
+
 ## 10. november
 
 ### Agenda
