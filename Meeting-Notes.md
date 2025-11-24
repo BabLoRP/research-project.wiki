@@ -1,3 +1,15 @@
+## 24. november
+
+### Agenda
+
+- Since last time:
+  - VSCode extension
+  - Config stuff and bug fixes
+  - Early report stuff
+- Today: Focus on report
+- No meeting with Mircea, we write update email at end of day
+
+
 ## 17. november
 
 ### Agenda
