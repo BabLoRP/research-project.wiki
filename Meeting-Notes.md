@@ -12,7 +12,17 @@
 
 ### Meeting with Mircea
 
-- Report so far
+- Thesis write up - confirmed supervisor
+- Multi-view, last big feature
+- Report so far. Structure and naming
+- Introduction: Motivation
+- Background: What you need to know
+- Related work: How others tried to solve it
+  - ArchUnit
+  - pyreverse
+  - Softwarenaut, FAMIX, multi-language, but not multi-view
+  - What we do: Keep it simple, multi-language, multi-view, no constraints
+
 
 
 ## 24. november
