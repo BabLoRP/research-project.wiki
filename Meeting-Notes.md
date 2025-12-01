@@ -1,3 +1,20 @@
+## 1. december
+
+### Agenda
+
+- Since last time:
+  - Multi-view
+- Today: Report
+  - Overview of structure and contents
+    ![report-overview](https://github.com/user-attachments/assets/d34b2f4d-eb48-4463-aa6a-b92614dacbfa)
+  - Improve Overleaf setup
+  - Start writing
+
+### Meeting with Mircea
+
+- Report so far
+
+
 ## 24. november
 
 ### Agenda
