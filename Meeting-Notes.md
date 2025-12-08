@@ -1,3 +1,15 @@
+## 8. december
+
+### Agenda
+
+- Since last time:
+  - Multi view with multiple packages
+- Report!
+
+### Meeting with Mircea
+- Draft?
+- Abstract or not?
+
 ## 1. december
 
 ### Agenda
