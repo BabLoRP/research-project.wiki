@@ -7,8 +7,24 @@
 - Report!
 
 ### Meeting with Mircea
-- Draft?
-- Abstract or not?
+
+- Architecture diagrams: 
+  - Application looks empty, consider abstraction level
+  - Hide Utils and Enums, show core models and application classes
+- Related work/tools: How much?
+  - Amount is fine, focus on _how_ they implemented it. Open vs closed source
+- Introduction: Add ArchLens, clear connection to the problem we are trying to solve
+- Just C#, or language-agnostic? Opt-out or opt-in? Both can work
+- Discussion section, what to include?
+  - Different import dependencies, i.e. imports within method
+  - Performance and caching
+- Future work: Three important sections, short and sweet
+  - Maybe put conclusion together with future work
+- Exam: How long, presentation, room and time?
+  - SAP will mail us room and time
+  - 1 hour and 20 min max
+  - Presentation: Summary of our work in approx. 10-15 min, same structure as report
+- We send draft wednesday afternoon, get feedback on friday
 
 ## 1. december
 
