@@ -11,6 +11,9 @@
   - Discussion
 - Other prep
 - Schedule for thesis + supervision meetings
+  - Tuesday and friday off (work/thesis)
+  - Monday: 9.30 - 16
+  - Wednesday, thursday: 8.30 - 16
 - Problem statement (deadline 30/1)
 
 ## 8. december
