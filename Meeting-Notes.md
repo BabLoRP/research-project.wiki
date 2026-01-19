@@ -1,3 +1,18 @@
+## 19. january
+
+### Agenda
+
+- Presentation!
+  - Research question
+  - Background: Intro to old ArchLens
+  - Related work
+  - Design constraints
+  - Implementation: Architecture
+  - Discussion
+- Other prep
+- Schedule for thesis + supervision meetings
+- Problem statement (deadline 30/1)
+
 ## 8. december
 
 ### Agenda
